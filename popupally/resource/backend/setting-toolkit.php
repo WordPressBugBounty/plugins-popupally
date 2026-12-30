@@ -1,7 +1,7 @@
 <div class="popupally-setting-section">
 	<div class="ambitionally-toolkit-section-header">
-		<div class="ambitionally-toolkit-section-title">AccessAlly&reg; Designs Intuitive Software For Ambitious Business Owners</div>
-		<div class="ambitionally-toolkit-section-subtitle">Check out our other products, we've created a full toolkit to help you succeed online.</div>
+		<div class="ambitionally-toolkit-section-title">Get More From PopupAlly</div>
+		<div class="ambitionally-toolkit-section-subtitle">Upgrade to PopupAlly Pro for more ways to grow your list.</div>
 	</div>
 	<div class="ambitionally-toolkit-product-container">
 		<div class="ambitionally-toolkit-product-icon">
@@ -15,21 +15,4 @@
 			<a class="ambitionally-toolkit-product-desc-link" href="https://popupally.com/" target="_blank">Check it out!</a>
 		</div>
 	</div>
-	<div class="ambitionally-toolkit-product-container">
-		<div class="ambitionally-toolkit-product-icon">
-			<a href="https://accessally.com/features/" target="_blank">
-				<img src="<?php echo esc_attr(PopupAlly::$PLUGIN_URI); ?>resource/backend/img/toolkit/accessally-icon.png" />
-			</a>
-		</div>
-		<div class="ambitionally-toolkit-product-desc">
-			<div class="ambitionally-toolkit-product"><a href="https://accessally.com/" target="_blank">AccessAlly</a></div>
-			<div class="ambitionally-toolkit-product-desc-text">The most advanced user-friendly membership site plugin for ActiveCampaign, Infusionsoft, Ontraport, ConvertKit and Drip on the market, that organically cross-sells your products.</div>
-			<a class="ambitionally-toolkit-product-desc-link" href="https://accessally.com/" target="_blank">Check it out!</a>
-		</div>
-	</div>
-	<a class="ambitionally-toolkit-website-link" href="https://accessally.com/" target="_blank">
-		<div class="ambitionally-toolkit-website-button">
-			Go to AccessAlly.com
-		</div>
-	</a>
 </div>

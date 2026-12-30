@@ -1,6 +1,8 @@
 <?php
 if (!class_exists('PopupAllyDefaultTemplate')) {
 	class PopupAllyDefaultTemplate extends PopupAllyTemplate {
+		public $style_template_checked_replace = array();
+
 		public function __construct() {
 			parent::__construct();
 			$this->uid = 'bxsjbi';

@@ -3,7 +3,8 @@
  Plugin Name: PopupAlly
  Plugin URI: https://popupally.com/
  Description: Want to increase your subscriber base? Exit-intent popups allow you to capture lost visitors and have been shown to increase conversion by over 300%. PopupAlly allows you to create advanced popup signup forms in under 5 minutes, even if you don't know code. PopupAlly's visual editor allows you to customize the look-and-feel of your popups with an instant preview, saving you lots of time.
- Version: 2.1.7
+ Version: 2.1.8
+ Requires PHP: 8.1
  Author: Caseproof
  Author URI: https://popupally.com/
 */
@@ -21,7 +22,7 @@
 if (!class_exists('PopupAlly')) {
 	class PopupAlly {
 		/// CONSTANTS
-		const VERSION = '2.1.6';
+		const VERSION = '2.1.8';
 
 		const SETTING_KEY_ALL = '_popupally_setting';
 		const SETTING_KEY_CODE = '_popupally_setting_code';
@@ -632,8 +633,8 @@ if (!class_exists('PopupAlly')) {
 				$version = explode('.', PHP_VERSION);
 				define('PHP_VERSION_ID', ($version[0] * 10000 + $version[1] * 100 + $version[2]));
 			}
-			if (PHP_VERSION_ID < 50300) {
-				$message = 'The server is currently running PHP Version ' . PHP_VERSION . '. PopupAlly needs at least PHP 5.3 to function properly. Please ask your host to upgrade.';
+			if (PHP_VERSION_ID < 80100) {
+				$message = 'The server is currently running PHP Version ' . PHP_VERSION . '. PopupAlly needs at least PHP 8.1 to function properly. Please ask your host to upgrade.';
 				if (false !== $setting) {
 					add_settings_error($setting, 'php_version_error', $message, 'error');
 				} else {

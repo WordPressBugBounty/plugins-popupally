@@ -1,6 +1,6 @@
 === PopupAlly ===
 
-Contributors: cartpauj,sethshoultes,supercleanse
+Contributors: cartpauj,supercleanse
 Plugin Name: PopupAlly
 Plugin URI: https://popupally.com
 Donate link: https://popupally.com
@@ -8,8 +8,9 @@ Tags: popups, free popups, lightbox, conversion, sign-up form
 Author URI: https://popupally.com
 Author: Caseproof
 Requires at least: 6.0
-Tested up to: 7.0
-Stable tag: 2.1.7
+Requires PHP: 8.1
+Tested up to: 7.2
+Stable tag: 2.1.8
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -23,7 +24,7 @@ Exit-intent popups allow you to capture lost visitors and have been shown to inc
 Beyond popups, with PopupAlly you can also design an optin box that's embedded anywhere on your site like in your sidebar, below your blog posts, or under your header as a horizontal opt-in.
 
 > **Premium Support**
-> The AccessAlly Team does not monitor the WordPress.org forums for the free popup plugin, but you'll find our [extensive tutorials](https://kb.accessally.com/tutorials/whats-the-difference-between-popupally-pro-and-the-free-version/) will help you get started fast!
+> We do not monitor the WordPress.org forums for the free popup plugin, but you'll find our [extensive tutorials](https://kb.accessally.com/tutorials/whats-the-difference-between-popupally-pro-and-the-free-version/) will help you get started fast!
 >
 > Hands-on concierge email support is available to [PopupAlly Pro plugin](https://popupally.com?utm_source=wordpressdirectory&utm_medium=banner&utm_content=main&utm_campaign=popupallypro) customers.
 >
@@ -101,19 +102,12 @@ With PopupAlly you can easily customize the look and feel of your lightbox popup
 > **Find Out Why PopupAlly Was Featured In Entrepreneur.com**
 > "PopupAlly resulted in a 32% increase in our conversion rate and more than tripled our email database in two months." -Adam Callinan, Entrepreneur.com
 
-At AccessAlly, we understand what it's like to outgrow your systems. We've helped 100,000+ business owners scale on their terms. In fact, AccessAlly provides training to over 2,578,387 end users. We're proud to have created a combination of a [MemberPress alternative](https://accessally.com/compare/accessally-vs-memberpress/) and [LearnDash alternative](https://accessally.com/compare/accessally-vs-learndash/) that to create both membership sites and online courses that scale.
+PopupAlly is made by [Caseproof](https://caseproof.com/), the team behind [MemberPress](https://memberpress.com/), [Pretty Links](https://prettylinks.com/), [ThirstyAffiliates](https://thirstyaffiliates.com/), and [Members](https://members-plugin.com/).
 
 You can get in touch with us through our [contact page](https://accessally.com/contact).
 
-If you use one of the following email marketing platforms, then you'll love AccessAlly's [membership sites](https://accessally.com/blog/increase-online-sales/creating-membership-sites/membership-site-examples/) integration and added functionality for:
+Download our free WordPress popup plugin and increase your optin subscriber rate today!
 
-* [ActiveCampaign LMS](https://accessally.com/integrations/activecampaign)
-* [ConvertKit Membership plugin](https://accessally.com/integrations/convertkit)
-* [Drip LMS](https://accessally.com/integrations/drip)
-* [Infusionsoft LMS](https://accessally.com/integrations/infusionsoft)
-* [Ontraport LMS](https://accessally.com/integrations/ontraport)
-
-Download [AccessAlly](https://accessally.com)'s free WordPress popup plugin and increase your optin subscriber rate today!
 == Installation ==
 
 1. Activate the PopupAlly plugin
@@ -129,6 +123,12 @@ Download [AccessAlly](https://accessally.com)'s free WordPress popup plugin and 
 4. Control exactly when and where the popup will appear!
 
 == Changelog ==
+= 2.1.8 =
+* Now requires PHP 8.1 or newer
+* PHP 8.5 compatibility
+* WP 7.2 compatibility
+* Removed AccessAlly promotion from the settings screen
+
 = 2.1.7 =
 * WP 6.9 Compatiblity check
 * Removed 30 Day List Building Challenge
@@ -345,12 +345,12 @@ If you don't have an email platform yet, here are some suggestions:
 * [Drip](https://accessally.com/drip)
 * [Infusionsoft](https://accessally.com/infusionsoft)
 * [Ontraport](https://accessally.com/ontraport)
-* [MailChimp](https://nathalielussier.com/mailchimp)
-* [AWeber](https://nathalielussier.com/aweber)
+* [MailChimp](https://mailchimp.com/)
+* [AWeber](https://www.aweber.com/)
 
 Not sure how to choose between these options? Read our full [CRM comparison](https://accessally.com/crm-comparison) and see how they [stack up](https://accessally.com/blog/online-business-tools/tool-reviews/marketing-automation-tools/).
 
-Here is a tutorial video to help you integrate [MailChimp](http://nathalielussier.com/mailchimp) / [AWeber](http://nathalielussier.com/aweber) with PopupAlly.
+Here is a tutorial video to help you integrate [MailChimp](https://mailchimp.com/) / [AWeber](https://www.aweber.com/) with PopupAlly.
 [youtube http://www.youtube.com/watch?v=q7xiX_BWTbU]
 
 = Can I setup the popup for every post and page on my site? =
